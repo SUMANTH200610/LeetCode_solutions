@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0779-k-th-symbol-in-grammar) |
 | [0836-rectangle-overlap](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0877-stone-game) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Design
 |  |
 | ------- |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0268-missing-number) |
+| [0779-k-th-symbol-in-grammar](https://github.com/SUMANTH200610/LeetCode_solutions/tree/master/0779-k-th-symbol-in-grammar) |
 ## Counting
 |  |
 | ------- |
